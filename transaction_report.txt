@@ -1,0 +1,12 @@
+bankaccount1.transferTo(hacker, 100000);
+Tài khoản nhận không hợp lệ
+//
+bankaccount1.transferTo(bankaccount1, 100000);
+Không thể chuyển tiền cho chính mình
+//
+bankaccount1.transferTo(bankaccount2, -50000);
+bankaccount1.transferTo(bankaccount2, Infinity);
+bankaccount1.transferTo(bankaccount2, NaN);
+Số tiền chuyển không hợp lệ
+500000
+500000

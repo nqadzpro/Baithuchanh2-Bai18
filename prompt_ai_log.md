@@ -1,0 +1,1 @@
+Hãy đóng vai một Tester ngân hàng. Đưa ra 4 kịch bản giao dịch (Edge cases) dị thường liên quan đến tương tác đối tượng để cố tình làm hỏng hàm transferTo của tôi (Ví dụ: Alice tự chuyển tiền cho chính Alice)
